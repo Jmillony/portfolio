@@ -1,0 +1,17 @@
+{
+  "info": {
+    "name": "WorkOrders API (Starter)",
+    "_postman_id": "e5c6d5f8-0000-0000-0000-000000000000",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List Work Orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/workorders", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["workorders"] }
+      }
+    }
+  ]
+}
